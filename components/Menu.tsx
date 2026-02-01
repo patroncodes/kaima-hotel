@@ -11,32 +11,11 @@ import { useState, useEffect } from "react";
 import Link from "next/link";
 import Socials from "@/components/Socials";
 import CurvyLineEffect from "@/components/CurvyLineEffect";
-import ReservationForm from "@/components/ReservationForm";
+import ReservationModal from "@/components/ReservationModal";
+import { navItems } from "@/constants";
+import { cn } from "@/lib/utils";
 
 const Menu = () => {
-  const navItems = [
-    {
-      name: "About Us",
-      link: "/about",
-    },
-    {
-      name: "Facilities",
-      link: "/facilities",
-    },
-    {
-      name: "Rooms & Suites",
-      link: "/rooms",
-    },
-    {
-      name: "Gallery",
-      link: "/gallery",
-    },
-    {
-      name: "Contact",
-      link: "/contact",
-    },
-  ];
-
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
@@ -86,13 +65,16 @@ const Menu = () => {
               key={`mobile-link-${idx}`}
               href={item.link}
               onClick={closeMenu}
-              className="relative z-30 text-2xl text-neutral-600 dark:text-neutral-300"
+              className={cn(
+                "relative z-30 text-2xl transition-all duration-200 ease-in-out",
+                item.link === "/reservation"
+                  ? "text-primary-secondary font-semibold hover:underline"
+                  : "font-medium text-neutral-300 hover:text-neutral-400",
+              )}
             >
               <span className="block">{item.name}</span>
             </Link>
           ))}
-
-          <ReservationForm />
         </div>
 
         <div className="bg-primary-main hidden h-full w-1/2 items-center justify-center text-neutral-400 md:flex md:flex-col">

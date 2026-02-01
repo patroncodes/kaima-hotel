@@ -35,6 +35,20 @@ export const metadata: Metadata = {
     ],
     apple: "/apple-icon.png",
   },
+  openGraph: {
+    title: "Kaima Hotel & Resort",
+    description: "Enjoy a luxurious stay at our hotel",
+    url: "https://kaimahotel.com",
+    siteName: "Kaima Hotel & Resort",
+    images: [
+      {
+        url: "/elegant-restaurant-interior-detail-brass-door-hand.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Kaima Hotel & Resort Interior",
+      },
+    ],
+  },
 };
 
 export default function RootLayout({

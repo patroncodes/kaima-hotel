@@ -1,5 +1,5 @@
 import Image from "next/image";
-import ReservationForm from "@/components/ReservationForm";
+import ReservationModal from "@/components/ReservationModal";
 
 const Hero = () => {
   return (
@@ -29,7 +29,7 @@ const Hero = () => {
             culinary jewel inside 14th-century Kasteel Geemert.
           </p>
 
-          <ReservationForm
+          <ReservationModal
             showIcon
             iconPosition="left"
             className="bg-primary-secondary hover:bg-primary-secondary gap-2 px-8 text-base font-light tracking-wide text-white"

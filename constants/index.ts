@@ -1,3 +1,34 @@
+export const navItems = [
+  {
+    name: "Home",
+    link: "/",
+  },
+  {
+    name: "Facilities",
+    link: "/facilities",
+  },
+  {
+    name: "About Us",
+    link: "/about",
+  },
+  {
+    name: "Rooms & Suites",
+    link: "/rooms",
+  },
+  {
+    name: "Gallery",
+    link: "/gallery",
+  },
+  {
+    name: "Contact",
+    link: "/contact",
+  },
+  {
+    name: "Make a Reservation",
+    link: "/reservation",
+  },
+];
+
 export const facilities = [
   {
     id: "swimming-pool",

@@ -7,11 +7,14 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Contact Us - Kaima Hotel & Resort",
-  description: "Get in touch with Kaima Hotel & Resort. Whether you have questions about our accommodations, bookings, events, or facilities, our team is ready to assist you. Contact us today for a memorable stay.",
-  keywords: "contact Kaima Hotel, hotel contact information, Anambra hotel contact, hotel booking inquiry, hotel location, hotel phone number, hotel email",
+  description:
+    "Get in touch with Kaima Hotel & Resort. Whether you have questions about our accommodations, bookings, events, or facilities, our team is ready to assist you. Contact us today for a memorable stay.",
+  keywords:
+    "contact Kaima Hotel, hotel contact information, Anambra hotel contact, hotel booking inquiry, hotel location, hotel phone number, hotel email",
   openGraph: {
     title: "Contact Us - Kaima Hotel & Resort",
-    description: "Get in touch with Kaima Hotel & Resort. Whether you have questions about our accommodations, bookings, events, or facilities, our team is ready to assist you.",
+    description:
+      "Get in touch with Kaima Hotel & Resort. Whether you have questions about our accommodations, bookings, events, or facilities, our team is ready to assist you.",
     url: "https://kaimahotel.com/contact",
     siteName: "Kaima Hotel & Resort",
     images: [
@@ -32,7 +35,7 @@ export default function ContactPage() {
     <div className="min-h-screen space-y-8">
       <SectionHero
         title="Get in Touch"
-        subtitle=" We'd love to hear from you! Whether you have a question about our
+        subtitle="We'd love to hear from you! Whether you have a question about our
           menu, reservations, private events, or anything else, our team is
           ready to assist you. Reach out using the contact information below or
           fill out the form, and we'll get back to you as soon as possible."

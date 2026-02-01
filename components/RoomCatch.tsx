@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Room } from "@/types";
 
 const RoomCatch = ({ image, title, catch: catchPhrase, gallery }: Room) => (
   <div className="relative flex h-screen w-full items-center justify-center">

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Facility } from "@/types";
 
 const FacilityCard = ({ title, description, image, features }: Facility) => {
   return (

@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Room } from "@/types";
 
 const RoomCard = ({ id, title, description, price, image }: Room) => {
   return (

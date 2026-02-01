@@ -1,4 +1,4 @@
-import ReservationForm from "@/components/ReservationForm";
+import ReservationModal from "@/components/ReservationModal";
 import { Room } from "@/types";
 import Image from "next/image";
 
@@ -39,7 +39,7 @@ const RoomInfo = ({ ...room }: Room) => {
           </div>
         </div>
 
-        <ReservationForm className="primary-btn" room={room.id} />
+        <ReservationModal className="primary-btn" room={room.id} />
       </div>
     </div>
   );
